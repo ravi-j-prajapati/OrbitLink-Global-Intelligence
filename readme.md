@@ -1,6 +1,6 @@
 # OrbitLink Global Intelligence: Enterprise LEO Satellite Broadband Analytics Platform
 
-## 📋 Executive Summary
+## 📋 Overview
 **OrbitLink Global Intelligence** is an end-to-end enterprise data analytics platform simulating operations for a Low-Earth Orbit (LEO) satellite broadband provider. This project models global constellation telemetry, subscriber usage patterns, hardware supply chain lifecycles, and infrastructure financial P&L. Designed with a 100,000-row scaled dimensional dataset, the platform spans relational database engineering (MySQL), advanced SQL analytics, and multi-platform dashboard engineering across Power BI, Tableau, and Excel.
 
 ---
@@ -21,8 +21,8 @@ OrbitLink-Global-Intelligence/
 ```
 
 ### 🏁 Project Phases:
-- Phase 1: Phase 1: Architecture, Repository Setup & Documentation 🔄
-- Phase 2: MySQL Database Schema Design & DDL Scripting ⏳
+- Phase 1: Phase 1: Architecture, Repository Setup & Documentation ✅
+- Phase 2: MySQL Database Schema Design & DDL Scripting 🔄
 - Phase 3: Python Synthetic Data Generation & MySQL Ingestion ⏳
 - Phase 4: Advanced SQL Analytics & Views Engineering ⏳
 - Phase 5: Multi-Tool Dashboard Development (Power BI, Tableau, Excel) ⏳
