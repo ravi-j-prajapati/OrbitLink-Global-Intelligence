@@ -38,9 +38,9 @@ The database follows a strict Star Schema layout optimized for analytical querie
 ┌────────────────────────┐      ┌───┴────────────────────┐
 │     dim_gateways       │◄─────┤ fact_network_telemetry │
 └───────────┬────────────┘ 1    └────────────────────────┘
-            │ 1                                         
-            │                                           
-            │ M                                         
+            |                                         
+            |                                           
+            |                                       
 ┌───────────┴────────────┐      ┌────────────────────────┐
 │     dim_subscribers    │◄─────┤ fact_subscriber_usage  │
 └───────────┬────────────┘ 1    └────────────────────────┘
