@@ -7,7 +7,6 @@ import numpy as np
 def generate_csv_data():
     print("🚀 Starting synthetic data generation for OrbitLink Global Intelligence...")
     
-    # Create raw data directory if it doesn't exist
     output_dir = os.path.join("data_pipeline", "raw")
     os.makedirs(output_dir, exist_ok=True)
     
@@ -101,8 +100,8 @@ def generate_csv_data():
             'date': u_date.strftime('%Y-%m-%d'),
             'subscriber_id': random.choice(df_subscribers['subscriber_id']),
             'data_consumed_gb': round(random.uniform(1.5, 45.0), 2),
-            'peak_hour_congestion_flag': random.choices([True, False], weights=[30, 70])[0],
-            'fup_triggered_flag': random.choices([True, False], weights=[5, 95])[0]
+            'peak_hour_congestion_flag': int(random.choices([True, False], weights=[30, 70])[0]),
+            'fup_triggered_flag': int(random.choices([True, False], weights=[5, 95])[0])
         })
     df_usage = pd.DataFrame(usage)
     df_usage.to_csv(os.path.join(output_dir, 'fact_subscriber_usage.csv'), index=False)
